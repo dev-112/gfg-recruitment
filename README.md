@@ -1,0 +1,1 @@
+Basic Python practice problems covering arrays, strings, mathematical logic, matrices and pattern printing for GFG recruitment.
